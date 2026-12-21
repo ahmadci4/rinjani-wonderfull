@@ -1,442 +1,375 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rinjani Wonderfull | Epic Trekking Packages</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Discover our premium Mount Rinjani trekking packages. Choose from Sembalun, Senaru, or Torean routes for an unforgettable adventure in Lombok.">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1862be', 
-                        primaryDark: '#124d96',
-                        secondary: '#f8fafc',
-                        textDark: '#1e293b',
-                        textGray: '#475569'
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <title>Rinjani Trekking Packages & Prices - Rinjani Wonderfull</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
-        .hero-bg {
-            background-image: linear-gradient(rgba(30, 41, 59, 0.7), rgba(30, 41, 59, 0.8)), url('images/hero.jpg');
-            background-position: center; 
-            background-size: cover; 
-            background-repeat: no-repeat;
-            background-attachment: fixed;
+        :root {
+            --primary: #1a4d2e;
+            --primary-dark: #123620;
+            --accent: #e67e22;
+            --light: #f8f9fa;
+            --dark: #2c3e50;
+            --gray: #6c757d;
         }
-
-        /* Mobile Menu Transitions */
-        #mobile-menu {
-            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            transform: translateX(100%);
-        }
-        #mobile-menu.open {
-            transform: translateX(0);
-        }
-
-        /* Floating Menu Transitions */
-        .chat-option {
-            opacity: 0;
-            transform: translateY(20px) scale(0.9);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            pointer-events: none;
-        }
-        .chat-menu-open .chat-option {
-            opacity: 1;
-            transform: translateY(0) scale(1);
-            pointer-events: auto;
-        }
-        .chat-menu-open .chat-option:nth-child(1) { transition-delay: 0.05s; }
-        .chat-menu-open .chat-option:nth-child(2) { transition-delay: 0.1s; }
-        .chat-menu-open .chat-option:nth-child(3) { transition-delay: 0.15s; }
-        .chat-menu-open .chat-option:nth-child(4) { transition-delay: 0.2s; }
-        .chat-menu-open .chat-option:nth-child(5) { transition-delay: 0.25s; }
-
-        .line-clamp-3 {
-            display: -webkit-box;
-            -webkit-line-clamp: 3;
-            -webkit-box-orient: vertical;  
-            overflow: hidden;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--dark); background: var(--light); line-height: 1.6; }
+        header { background: var(--primary); color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        nav a { color: #fff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: var(--accent); }
+        .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1600&q=80') center/cover; color: #fff; text-align: center; padding: 4.5rem 1rem; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 0.75rem; }
+        .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto; opacity: 0.95; }
+        .container { max-width: 1200px; margin: 3rem auto; padding: 0 1.5rem; }
+        .section-title { text-align: center; margin-bottom: 2.5rem; }
+        .section-title h2 { font-size: 2rem; color: var(--primary); margin-bottom: 0.5rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.75rem; }
+        .card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.07); display: flex; flex-direction: column; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card-header { background: var(--primary); color: #fff; padding: 1.25rem; }
+        .card-header .badge { display: inline-block; background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: bold; padding: 0.25rem 0.6rem; border-radius: 20px; margin-bottom: 0.5rem; text-transform: uppercase; }
+        .card-header h3 { font-size: 1.25rem; }
+        .card-body { padding: 1.25rem; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .card-body ul { list-style: none; margin: 1rem 0; font-size: 0.95rem; }
+        .card-body ul li { margin-bottom: 0.45rem; }
+        .card-body ul li i { color: var(--primary); width: 20px; }
+        .price-tag { font-size: 1.2rem; font-weight: bold; color: var(--accent); margin-bottom: 1rem; }
+        .btn { display: inline-block; text-align: center; background: var(--primary); color: #fff; text-decoration: none; padding: 0.7rem 1.2rem; border-radius: 6px; font-weight: 600; transition: background 0.3s; }
+        .btn:hover { background: var(--primary-dark); }
+        .btn-accent { background: var(--accent); }
+        .btn-accent:hover { background: #d35400; }
+        .price-table-section { background: #fff; border-radius: 12px; padding: 2rem; margin-top: 3.5rem; box-shadow: 0 4px 15px rgba(0,0,0,0.06); }
+        .table-wrap { overflow-x: auto; margin-top: 1rem; margin-bottom: 2rem; }
+        table { width: 100%; border-collapse: collapse; min-width: 600px; }
+        th, td { padding: 0.85rem 1rem; text-align: center; border-bottom: 1px solid #e9ecef; }
+        th { background: var(--primary); color: #fff; }
+        td:first-child, th:first-child { text-align: left; font-weight: 600; }
+        tr:nth-child(even) { background: #f8f9fa; }
+        .inc-exc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .box { background: #fff; padding: 1.75rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .box h3 { color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
+        .box ul { list-style: none; }
+        .box ul li { margin-bottom: 0.5rem; display: flex; align-items: flex-start; gap: 8px; }
+        footer { background: var(--dark); color: #ddd; text-align: center; padding: 2rem 1rem; margin-top: 4rem; }
+        footer a { color: var(--accent); text-decoration: none; }
     </style>
 </head>
-<body class="font-sans text-textGray bg-gray-50 antialiased relative overflow-x-hidden">
+<body>
 
-    <!-- Floating Multi-Contact Menu -->
-    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
-        <!-- Menu Items -->
-        <div id="chat-menu" class="flex flex-col gap-3 mb-2">
-            <a href="https://tiktok.com/@rinjaniwonderfull" target="_blank" class="chat-option flex items-center justify-center w-12 h-12 bg-black text-white rounded-full shadow-lg hover:scale-110 hover:bg-gray-800 transition-transform">
-                <i class="ph-fill ph-tiktok-logo text-2xl"></i>
-            </a>
-            <a href="https://instagram.com/rinjaniwonderfull" target="_blank" class="chat-option flex items-center justify-center w-12 h-12 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white rounded-full shadow-lg hover:scale-110 transition-transform">
-                <i class="ph-fill ph-instagram-logo text-2xl"></i>
-            </a>
-            <a href="mailto:rinjaniwonderfull@gmail.com" class="chat-option flex items-center justify-center w-12 h-12 bg-[#EA4335] text-white rounded-full shadow-lg hover:scale-110 hover:bg-[#d33c2f] transition-transform">
-                <i class="ph-fill ph-envelope-simple text-2xl"></i>
-            </a>
-            <a href="#" class="chat-option flex items-center justify-center w-12 h-12 bg-[#09B83E] text-white rounded-full shadow-lg hover:scale-110 transition-transform">
-                <i class="ph-fill ph-wechat-logo text-2xl"></i>
-            </a>
-            <a href="https://wa.me/6285929141746?text=Hello%20Rinjani%20Wonderfull,%20I%20would%20like%20to%20plan%20my%20adventure!" target="_blank" class="chat-option flex items-center justify-center w-12 h-12 bg-[#25D366] text-white rounded-full shadow-lg hover:scale-110 hover:bg-[#1ebe5d] transition-transform">
-                <i class="ph-fill ph-whatsapp-logo text-2xl"></i>
-            </a>
-        </div>
-        
-        <!-- Main Toggle Button -->
-        <button id="chat-toggle" class="flex items-center justify-center w-14 h-14 bg-primary text-white rounded-full shadow-2xl hover:bg-primaryDark transition-all duration-300 hover:shadow-primary/50 group">
-            <i id="chat-icon" class="ph-fill ph-chat-teardrop-dots text-3xl group-hover:scale-110 transition-transform duration-300"></i>
-        </button>
+<header>
+    <a href="index.html" class="logo"><i class="fa-solid fa-mountain-sun"></i> Rinjani Wonderfull</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="guide.html">Guide, Tips & FAQ</a>
+        <a href="https://www.rinjaniwonderfull.com" target="_blank">Book Now</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Mount Rinjani Trekking Packages</h1>
+    <p>Choose the trekking route that fits your schedule and fitness level with Rinjani Wonderfull — experienced local guides and porters from Senaru & Sembalun, Lombok.</p>
+</section>
+
+<main class="container">
+    <div class="section-title">
+        <h2>Explore Our Packages</h2>
+        <p>All packages include accommodation before the trek, entrance fees & insurance, meals, camping gear, and Lombok shuttle transport.</p>
     </div>
 
-    <!-- Header / Navbar -->
-    <header class="bg-white sticky top-0 z-50 shadow-sm">
-        <div class="container mx-auto px-4 lg:px-12 py-4 flex items-center justify-between">
-            
-            <!-- Logo -->
-            <a href="index.html" class="flex items-center gap-2">
-                <img src="images/logo.png" alt="Logo" class="h-16 lg:h-20 w-auto object-contain">
-            </a>
-            
-            <!-- Desktop Nav -->
-            <nav class="hidden lg:flex items-center gap-8 font-medium text-sm">
-                <a href="index.html" class="hover:text-primary transition-colors">HOME</a>
-                <a href="packages.html" class="text-primary font-semibold hover:text-primary transition-colors border-b-2 border-primary pb-1">PACKAGES</a>
-                <a href="blog-tips.html" class="hover:text-primary transition-colors">BLOG</a>
-                <a href="index.html#experience-wonder" class="hover:text-primary transition-colors pb-1">ABOUT</a>
-                <a href="booking-transport.html" class="hover:text-primary transition-colors">TRANSPORT</a>
-            </nav>
-            
-            <!-- Desktop Actions -->
-            <div class="hidden lg:flex items-center">
-                <a href="index.html#booking-form" class="bg-primary text-white px-6 py-2.5 rounded-full font-medium text-sm tracking-wide shadow-md hover:bg-primaryDark transition-all">BOOK RINJANI TREKK</a>
+    <div class="grid">
+        <!-- 2D1N Senaru Crater Rim -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Beginner Friendly</span>
+                <h3>2D1N Senaru Crater Rim</h3>
             </div>
-
-            <!-- Mobile Hamburger -->
-            <div class="lg:hidden flex items-center">
-                <button id="mobile-menu-btn" class="text-textDark z-50 p-2">
-                    <i class="ph ph-list text-3xl" id="menu-icon"></i>
-                </button>
+            <div class="card-body">
+                <div>
+                    <p>Perfect for beginners or travelers with limited time. Walk through shaded tropical rainforest to witness Segara Anak Lake & Mt. Barujari from Senaru Crater Rim.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 2 Days 1 Night (11–15 hrs total)</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Senaru – Crater Rim – Senaru</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Easy – Moderate</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $110 USD / pax (Group) | $150 USD (Private)</div>
+                    <a href="package-detail-2d1n-senaru.html" class="btn">View Itinerary</a>
+                </div>
             </div>
-            
         </div>
-    </header>
 
-    <!-- Mobile Menu Overlay -->
-    <div id="mobile-menu" class="fixed inset-0 bg-white z-30 lg:hidden flex flex-col justify-center items-center pt-20">
-        <nav class="flex flex-col items-center gap-6 text-textDark font-medium text-xl w-full px-6">
-            <a href="index.html" class="mobile-link hover:text-primary transition-colors py-2 border-b border-gray-100 w-full text-center">Home</a>
-            <a href="packages.html" class="mobile-link text-primary font-bold py-2 border-b border-gray-100 w-full text-center">Packages</a>
-            <a href="blog-tips.html" class="mobile-link hover:text-primary transition-colors py-2 border-b border-gray-100 w-full text-center">Blog</a>
-            <a href="index.html#about" class="mobile-link hover:text-primary transition-colors py-2 border-b border-gray-100 w-full text-center">About</a>
-            <a href="index.html#contact" class="mobile-link bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-primaryDark transition-all shadow-md mt-6">Book Now</a>
-        </nav>
+        <!-- 2D1N Sembalun Summit (NEW) -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Short Summit</span>
+                <h3>2D1N Sembalun Summit</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Designed for fit hikers with limited time who want to stand on the 3,726m summit of Mount Rinjani via the scenic Sembalun savanna trail.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 2 Days 1 Night</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Sembalun – Summit – Sembalun</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $115 USD / pax (Group) | $170 USD (Private)</div>
+                    <a href="package-detail-2d1n.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D2N Sembalun to Senaru -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Most Popular</span>
+                <h3>3D2N Summit Sembalun – Senaru</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Visit Sembalun Crater Rim, Rinjani Summit (3,726m), Segara Anak Lake, Hot Springs, and Senaru Crater Rim in a compact 3-day adventure.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 3 Days 2 Nights (~26 km)</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Sembalun – Summit – Lake – Senaru</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $150 USD / pax (Group) | $210 USD (Private)</div>
+                    <a href="package-detail-3d2n.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D2N Sembalun to Torean -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Scenic Route</span>
+                <h3>3D2N Summit Sembalun – Torean</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Summit Rinjani (3,726m), soak in the hot springs at Segara Anak Lake, camp at Kebon Jeruk, and descend past Penimbungan Waterfall to Torean.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 3 Days 2 Nights (~28 km)</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Sembalun – Summit – Lake – Torean</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $150 USD / pax (Group) | $210 USD (Private)</div>
+                    <a href="package-detail-3d2nsummit-torean.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D2N Senaru to Sembalun (NEW) -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Reverse Route</span>
+                <h3>3D2N Senaru to Sembalun</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Start through the cool Senaru rainforest, visit Segara Anak Lake & hot springs, camp at Sembalun Crater Rim, and summit Rinjani on Day 3.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 3 Days 2 Nights (~26 km)</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Senaru – Lake – Summit – Sembalun</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $150 USD / pax (Group) | $210 USD (Private)</div>
+                    <a href="package-detail-3d2n-senaru.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D2N Lake & Hot Springs Senaru - Torean -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">No Summit</span>
+                <h3>3D2N Lake & Hot Springs (Senaru – Torean)</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Enjoy the crater rim, Segara Anak Lake, natural hot springs, and Torean valley waterfalls without the grueling summit climb.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 3 Days 2 Nights</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Senaru – Lake – Torean</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Moderate</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">Contact for Custom Quote</div>
+                    <a href="package-detail-3d2n-torean.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4D3N Sembalun to Senaru -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Relaxed Pace</span>
+                <h3>4D3N Summit Sembalun – Senaru</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>A more relaxed pace with an extra night by Segara Anak Lake for fishing, swimming, and soaking in the hot springs before ascending Senaru Rim.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 4 Days 3 Nights (~26 km)</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Sembalun – Summit – Lake – Senaru</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Moderate – Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $170 USD / pax (Group) | $270 USD (Private)</div>
+                    <a href="package-detail-4d3n.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4D3N Sembalun to Torean -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Best Value</span>
+                <h3>4D3N Summit Sembalun – Torean</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Explore Sembalun Crater Rim, Rinjani Summit, Segara Anak Lake, Hot Springs, Kebon Jeruk campsite, and Penimbungan Waterfall at a comfortable pace.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 4 Days 3 Nights (~26 km)</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Sembalun – Summit – Lake – Torean</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Moderate – Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $170 USD / pax (Group) | $270 USD (Private)</div>
+                    <a href="package-detail-4d3n-torean.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4D3N Senaru to Sembalun -->
+        <div class="card">
+            <div class="card-header">
+                <span class="badge">Classic Reverse</span>
+                <h3>4D3N Senaru – Sembalun</h3>
+            </div>
+            <div class="card-body">
+                <div>
+                    <p>Ascend via Senaru’s lush forest, spend leisurely time at Segara Anak Lake, climb to Sembalun Crater Rim, and summit Rinjani for sunrise.</p>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Duration: 4 Days 3 Nights</li>
+                        <li><i class="fa-solid fa-route"></i> Route: Senaru – Lake – Summit – Sembalun</li>
+                        <li><i class="fa-solid fa-signal"></i> Difficulty: Moderate – Challenging</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="price-tag">From $170 USD / pax (Group) | $270 USD (Private)</div>
+                    <a href="package-detail-4d3n-senaru.html" class="btn">View Itinerary</a>
+                </div>
+            </div>
+        </div>
     </div>
-    
-    <!-- HERO SECTION -->
-    <section class="relative pt-32 pb-20 min-h-[50vh] flex items-center mt-[20px] hero-bg">
-        <div class="container mx-auto px-4 lg:px-12 relative z-20 text-center">
-            <h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-4">Curated Expeditions</h2>
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-                Choose Your <span class="text-primary">Epic Adventure</span>
-            </h1>
-            <p class="text-base md:text-lg text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
-                Whether you seek the adrenaline of reaching the summit, the tranquility of the crater lake, or the rich culture of the valleys, our masterfully crafted packages guarantee an experience of a lifetime.
-            </p>
-            
-            <!-- Quick Navigation Pills -->
-            <div class="flex flex-wrap justify-center gap-3">
-                <a href="#sembalun" class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-5 py-2 rounded-full hover:bg-primary hover:border-primary transition-all text-sm font-medium">Sembalun Route</a>
-                <a href="#senaru" class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-5 py-2 rounded-full hover:bg-primary hover:border-primary transition-all text-sm font-medium">Senaru Route</a>
-                <a href="#torean" class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-5 py-2 rounded-full hover:bg-primary hover:border-primary transition-all text-sm font-medium">Torean Route</a>
-            </div>
+
+    <!-- Official Price Tables -->
+    <section class="price-table-section" id="prices">
+        <div class="section-title" style="margin-bottom: 1rem;">
+            <h2>Official Trekking Price List (USD / Person)</h2>
+            <p>Prices vary depending on the number of participants and package type (Private vs Group).</p>
         </div>
+
+        <h3 style="color: var(--primary); margin-top: 1.5rem;">1. Private Package (Per Person)</h3>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rinjani Trekking Package</th>
+                        <th>2 Participants</th>
+                        <th>3–4 Participants</th>
+                        <th>5–6 Participants</th>
+                        <th>7+ Participants</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>2D/1N Senaru Rim</td><td>180 USD</td><td>170 USD</td><td>160 USD</td><td>150 USD</td></tr>
+                    <tr><td>2D/1N Sembalun Summit</td><td>200 USD</td><td>190 USD</td><td>180 USD</td><td>170 USD</td></tr>
+                    <tr><td>3D/2N Sembalun to Senaru</td><td>240 USD</td><td>225 USD</td><td>215 USD</td><td>210 USD</td></tr>
+                    <tr><td>3D/2N Sembalun to Torean</td><td>240 USD</td><td>225 USD</td><td>215 USD</td><td>210 USD</td></tr>
+                    <tr><td>4D/3N Sembalun to Senaru</td><td>300 USD</td><td>290 USD</td><td>280 USD</td><td>270 USD</td></tr>
+                    <tr><td>4D/3N Sembalun to Torean</td><td>300 USD</td><td>290 USD</td><td>280 USD</td><td>270 USD</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 style="color: var(--primary);">2. Group Package (Per Person)</h3>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rinjani Trekking Package</th>
+                        <th>2 Participants</th>
+                        <th>3–4 Participants</th>
+                        <th>5–6 Participants</th>
+                        <th>7+ Participants</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>2D/1N Senaru Rim</td><td>140 USD</td><td>130 USD</td><td>120 USD</td><td>110 USD</td></tr>
+                    <tr><td>2D/1N Sembalun Summit</td><td>145 USD</td><td>135 USD</td><td>125 USD</td><td>115 USD</td></tr>
+                    <tr><td>3D/2N Sembalun to Senaru</td><td>180 USD</td><td>170 USD</td><td>160 USD</td><td>150 USD</td></tr>
+                    <tr><td>3D/2N Sembalun to Torean</td><td>180 USD</td><td>170 USD</td><td>160 USD</td><td>150 USD</td></tr>
+                    <tr><td>4D/3N Sembalun to Senaru</td><td>200 USD</td><td>190 USD</td><td>180 USD</td><td>170 USD</td></tr>
+                    <tr><td>4D/3N Sembalun to Torean</td><td>200 USD</td><td>190 USD</td><td>180 USD</td><td>170 USD</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--gray);"><em>Note: For Group Packages, pick-up/drop-off from far locations (Tetebatu, Kuta Lombok, etc.) may incur an extra driver charge of IDR 100,000–200,000. Optional extra porter for personal bags is available at IDR 300,000/day (max 20 kg).</em></p>
     </section>
 
-    <!-- SEMBALUN ROUTE -->
-    <section id="sembalun" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4 lg:px-12">
-            <div class="mb-12 border-l-4 border-primary pl-6">
-                <h3 class="text-3xl md:text-4xl font-bold text-textDark mb-3">Sembalun Route</h3>
-                <p class="text-textGray max-w-3xl leading-relaxed">
-                    Famed as the "Path to the Summit," Sembalun begins in a high-altitude savanna. This route offers sweeping, dramatic landscapes and serves as the most direct, exhilarating ascent to the absolute peak of Mount Rinjani (3,726m).
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Package 1 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/sembalun-2d1nsummit.jpg" alt="Sembalun Summit 2D1N" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">2 Days 1 Night</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Challenging</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 leading-tight group-hover:text-primary transition-colors">Conquer the Peak Expedition</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">A fast-paced, exhilarating ascent designed for the bold. Push your limits and stand atop the 3,726m summit to witness a sunrise that crowns the Indonesian archipelago.</p>
-                        <a href="package-detail-2d1n.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-
-                <!-- Package 2 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/sembalun-3d2nsummit.jpg" alt="Sembalun 3D2N" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">3 Days 2 Nights</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Strenuous</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 leading-tight group-hover:text-primary transition-colors">The Classic Summit Journey</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">Experience the full glory of Rinjani. Reach the absolute peak, then descend into the mystical crater to marvel at the turquoise Segara Anak Lake and rejuvenate in natural hot springs.</p>
-                        <a href="package-detail-3d2n.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-
-                <!-- Package 3 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/sembalun-4d3nsummit.jpg" alt="Sembalun 4D3N" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">4 Days 3 Nights</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Moderate</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 leading-tight group-hover:text-primary transition-colors">The Ultimate Odyssey</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">A comprehensive, unhurried expedition across Rinjani's diverse terrains. Offering maximum immersion, this route allows your body to acclimatize perfectly for the grand summit push.</p>
-                        <a href="package-detail-4d3n.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-
-                <!-- Package 4 (Cultural) -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col relative">
-                    <div class="absolute top-0 right-0 bg-yellow-400 text-textDark text-[10px] font-bold px-3 py-1.5 rounded-bl-xl z-10 uppercase tracking-widest shadow-md">EXPLORE</div>
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/sembalun-panorama-walk.jpg" alt="Sembalun Panorama Walk" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">Half / Full Day</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Relaxed</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 leading-tight group-hover:text-primary transition-colors">EXPLORE SEMBALUN</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">Immerse yourself in the breathtaking foothills. Stroll through vibrant strawberry plantations, sweeping savannas, and connect with the heart of local agricultural life without the strenuous climb.</p>
-                        <a href="smbalun-panorama-walk.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
+    <!-- Included / Excluded -->
+    <div class="inc-exc-grid">
+        <div class="box">
+            <h3><i class="fa-solid fa-circle-check" style="color: #27ae60;"></i> Included in Package</h3>
+            <ul>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Professional licensed English-speaking trekking guide</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Experienced porters to carry logistics & camping gear</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Shuttle transportation around Lombok area</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> 1 night accommodation (hotel) before the hike</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Mount Rinjani entrance fee (ticket & insurance)</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Standard first aid kit</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Quality camping equipment & cooking gears</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Meals (3 times a day) & fresh fruits during the trek</li>
+                <li><i class="fa-solid fa-check" style="color: #27ae60;"></i> Mineral water (clean water) & soft drinks during the trek</li>
+            </ul>
         </div>
-    </section>
-
-    <!-- SENARU ROUTE -->
-    <section id="senaru" class="py-20 bg-white border-t border-gray-100">
-        <div class="container mx-auto px-4 lg:px-12">
-            <div class="mb-12 border-l-4 border-primary pl-6">
-                <h3 class="text-3xl md:text-4xl font-bold text-textDark mb-3">Senaru Route</h3>
-                <p class="text-textGray max-w-3xl leading-relaxed">
-                    Celebrated as the "Green Canopy," Senaru guides you through lush, ancient rainforests and captivating waterfalls. It is the perfect gateway for striking sunset views over the crater rim and deep cultural encounters.
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Package 1 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/senaru-2d1ncrater.jpg" alt="Senaru 2D1N" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">2 Days 1 Night</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Moderate</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 group-hover:text-primary transition-colors">Sunset Above the Clouds</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">A magical, highly rewarding trek for those short on time. Ascend through emerald rainforests to the Senaru Crater Rim and be gifted with a legendary, unobstructed sunset view overlooking the majestic lake.</p>
-                        <a href="package-detail-2d1n-senaru.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-
-                <!-- Package 2 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/senaru-4d3nsummit.jpg" alt="Senaru 4D3N" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">4 Days 3 Nights</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Challenging</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 group-hover:text-primary transition-colors">The Green Route to Glory</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">Begin in the cool, shaded canopies of Senaru, traverse the crater lake, and make a triumphant push for the summit. A beautifully balanced expedition combining vibrant flora with high-altitude majesty.</p>
-                        <a href="package-detail-4d3n-senaru.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-
-                <!-- Package 3 (Cultural) -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col relative">
-                    <div class="absolute top-0 right-0 bg-yellow-400 text-textDark text-[10px] font-bold px-3 py-1.5 rounded-bl-xl z-10 uppercase tracking-widest shadow-md">Culture & Nature</div>
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/bayan-panorama-walk.jpg" alt="Bayan Panorama Walk" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">1 Day Tour</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Relaxed</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 group-hover:text-primary transition-colors">Echoes of Bayan (Panorama Walk)</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">Step into the rich heritage of Bayan. Walk through terraced rice fields, uncover local cultural arts, and witness the raw power of the roaring Sindang Gile and Tiu Kelep waterfalls.</p>
-                        <a href="bayan-panorama-walk.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
+        <div class="box">
+            <h3><i class="fa-solid fa-circle-xmark" style="color: #c0392b;"></i> Excluded from Package</h3>
+            <ul>
+                <li><i class="fa-solid fa-xmark" style="color: #c0392b;"></i> Personal medicine</li>
+                <li><i class="fa-solid fa-xmark" style="color: #c0392b;"></i> Personal equipment (camera, hiking gear, etc.)</li>
+                <li><i class="fa-solid fa-xmark" style="color: #c0392b;"></i> Personal expenses during the trek</li>
+                <li><i class="fa-solid fa-xmark" style="color: #c0392b;"></i> Tips for your Driver, Porter & Guide</li>
+            </ul>
         </div>
-    </section>
+    </div>
+</main>
 
-    <!-- TOREAN ROUTE -->
-    <section id="torean" class="py-20 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-12">
-            <div class="mb-12 border-l-4 border-primary pl-6">
-                <h3 class="text-3xl md:text-4xl font-bold text-textDark mb-3">Torean Route</h3>
-                <p class="text-textGray max-w-3xl leading-relaxed">
-                    Widely acclaimed as the most dramatic and visually stunning trail. Torean is a journey into a mystical world, defined by towering vertical canyons, cascading rivers, and therapeutic natural hot springs.
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Package 1 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/torean-3d2nlake.jpg" alt="Torean 3D2N" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">3 Days 2 Nights</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Moderate</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 group-hover:text-primary transition-colors">The Hidden Canyon Escape</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">Bypass the grueling summit push and dive straight into nature's spa. Trek through breathtaking Jurassic Park-like gorges to soak in therapeutic hot springs beside the mesmerizing crater lake.</p>
-                        <a href="package-detail-3d2n-torean.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
+<footer>
+    <p>&copy; 2026 <strong>Rinjani Wonderfull</strong> — Senaru, Bayan, North Lombok, West Nusa Tenggara, Indonesia.</p>
+    <p><a href="guide.html">About Us, Trekking Tips & FAQ</a> | <a href="https://www.rinjaniwonderfull.com">www.rinjaniwonderfull.com</a></p>
+</footer>
 
-                <!-- Package 2 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col">
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/torean-3d2nsummit.jpg" alt="Torean Summit 3D" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">3 Days 2 Nights</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Strenuous</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 group-hover:text-primary transition-colors">Fast-Track Grandeur</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">A highly efficient, adrenaline-pumping route. Combine the high-altitude thrill of conquering the summit from Sembalun with a fast, dramatic descent through the stunning vertical cliffs of Torean.</p>
-                        <a href="package-detail-3d2n-summit-torean.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-
-                <!-- Package 3 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-2xl transition-all duration-300 group flex flex-col relative">
-                    <div class="absolute top-0 right-0 bg-yellow-400 text-textDark text-[10px] font-bold px-3 py-1.5 rounded-bl-xl z-10 uppercase tracking-widest shadow-md">Highly Rated</div>
-                    <div class="relative h-64 bg-gray-200 overflow-hidden">
-                        <img src="images/torean-4d3nsummit.jpg" alt="Torean Summit 4D" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute top-4 left-4 flex flex-col gap-2">
-                            <span class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider shadow-md">4 Days 3 Nights</span>
-                            <span class="bg-black/70 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded uppercase tracking-wider w-max">Challenging</span>
-                        </div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h4 class="text-xl font-bold text-textDark mb-3 group-hover:text-primary transition-colors">The Masterpiece Trail</h4>
-                        <p class="text-sm text-textGray mb-6 flex-grow line-clamp-3">Our crown jewel expedition. Summit the majestic peak and take your time absorbing the sheer beauty of the descent through the breathtaking, waterfall-laden valley of Torean. Perfection in pacing and scenery.</p>
-                        <a href="package-detail-4d3n-torean.html" class="text-center w-full bg-gray-50 text-primary border border-gray-200 hover:bg-primary hover:text-white hover:border-primary font-medium py-2 rounded transition-colors text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-textDark text-white pt-10 pb-6 border-t border-gray-800">
-        <div class="container mx-auto px-4 lg:px-12">
-            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400 gap-4">
-                <div class="font-bold text-xl text-white tracking-tight">RINJANI<span class="text-xs font-normal tracking-widest text-gray-400">WONDERFULL</span></div>
-                <div class="text-center">&copy; 2026 Rinjani Wonderfull. All rights reserved.</div>
-                <div class="flex justify-center items-center gap-6">
-                    <a href="#" class="hover:text-white transition-colors"><i class="ph-fill ph-facebook-logo text-2xl"></i></a>
-                    <a href="https://instagram.com/rinjaniwonderfull" target="_blank" class="hover:text-white transition-colors"><i class="ph-fill ph-instagram-logo text-2xl"></i></a>
-                    <a href="https://tiktok.com/@rinjaniwonderfull" target="_blank" class="hover:text-white transition-colors"><i class="ph-fill ph-tiktok-logo text-2xl"></i></a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- JAVASCRIPT -->
-    <script>
-        // Chatbase AI Integration
-            (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="z-dWdVKSDRhsT4Z9aQ2nu";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
-            
-        document.addEventListener('DOMContentLoaded', () => {
-            // Mobile Menu Toggle (Hamburger)
-            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const menuIcon = document.getElementById('menu-icon');
-            const mobileLinks = document.querySelectorAll('.mobile-link');
-
-            if(mobileMenuBtn && mobileMenu && menuIcon) {
-                mobileMenuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('open');
-                    if (mobileMenu.classList.contains('open')) {
-                        menuIcon.classList.replace('ph-list', 'ph-x');
-                    } else {
-                        menuIcon.classList.replace('ph-x', 'ph-list');
-                    }
-                });
-
-                mobileLinks.forEach(link => {
-                    link.addEventListener('click', () => {
-                        mobileMenu.classList.remove('open');
-                        menuIcon.classList.replace('ph-x', 'ph-list');
-                    });
-                });
-            }
-            // Floating Chat Menu
-            const chatToggleBtn = document.getElementById('chat-toggle');
-            const chatMenu = document.getElementById('chat-menu');
-            const chatIcon = document.getElementById('chat-icon');
-
-            if(chatToggleBtn && chatMenu && chatIcon) {
-                chatToggleBtn.addEventListener('click', () => {
-                    chatMenu.classList.toggle('chat-menu-open');
-                    if (chatMenu.classList.contains('chat-menu-open')) {
-                        chatIcon.classList.replace('ph-chat-teardrop-dots', 'ph-x');
-                    } else {
-                        chatIcon.classList.replace('ph-x', 'ph-chat-teardrop-dots');
-                    }
-                });
-            }
-        });
+<script>
+    console.log("Rinjani Wonderfull Packages loaded.");
+</script>
 </body>
 </html>
